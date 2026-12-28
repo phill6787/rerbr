@@ -1,3 +1,9 @@
+// Copyright (c) 2026 phill6787. All rights reserved.
+
+// This software is not licensed for distribution, modification, or commercial
+// use without explicit written permission from the author.
+
+
 //! Device I/O for wheel lock commands.
 
 /// Set Logitech wheel operating range (degrees) via Logitech Steering Wheel SDK.
