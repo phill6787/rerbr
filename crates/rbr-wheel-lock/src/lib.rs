@@ -1,3 +1,10 @@
+// Copyright (c) 2026 phill6787. All rights reserved.
+
+// This software is not licensed for distribution, modification, or commercial
+// use without explicit written permission from the author.
+
+
+
 //! Wheel hardware lock: set a supported wheel's physical lock-to-lock rotation.
 //!
 //! The device is identified by USB vendor/product (DirectInput product GUID). The selected steering
