@@ -3,7 +3,7 @@ name = "rbr-wheel-lock"
 version = "0.1.0"
 edition = "2021"
 description = "Wheel hardware lock (steering rotation) for supported USB wheels"
-license = "LicenseRef-PolyForm-Strict-1.0.0"
+licence-file = "LICENSE"
 
 [lib]
 name = "rbr_wheel_lock"
