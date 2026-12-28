@@ -1,3 +1,9 @@
+// Copyright (c) 2026 phill6787. All rights reserved.
+
+// This software is not licensed for distribution, modification, or commercial
+// use without explicit written permission from the author.
+
+
 //! HID command payloads for wheel lock protocols.
 
 /// Thrustmaster lock command (4 bytes): report id 0x40, command 0x11, then lock value as u16 LE.
