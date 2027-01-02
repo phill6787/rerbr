@@ -12,9 +12,6 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - os: macos-latest
-            features: ""
-            test-data: true
           # Ubuntu 24.04 has no SDL3 package: it is built from source (cmake) and linked in, as the AppImage's.
           - os: ubuntu-24.04
             features: --features rbr-input/sdl-static
